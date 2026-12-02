@@ -1,0 +1,100 @@
+{
+  "synced_at": "2026-12-01T12:00:00-05:00",
+  "accounts": [
+    {
+      "id": "demo_acct_venture_x",
+      "name": "Venture X (...1001)",
+      "type": "Credit Card",
+      "balance": -420.0,
+      "institution": "Capital One"
+    },
+    {
+      "id": "demo_acct_amex_gold",
+      "name": "American Express Gold Card (...1002)",
+      "type": "Credit Card",
+      "balance": -315.5,
+      "institution": "American Express"
+    },
+    {
+      "id": "demo_acct_sapphire",
+      "name": "Sapphire Preferred (...1003)",
+      "type": "Credit Card",
+      "balance": -185.0,
+      "institution": "Chase"
+    },
+    {
+      "id": "demo_acct_cfu",
+      "name": "Freedom Unlimited (...1004)",
+      "type": "Credit Card",
+      "balance": -92.4,
+      "institution": "Chase"
+    }
+  ],
+  "finicity_excluded": {
+    "hidden_account_count": 0,
+    "institutions": [],
+    "conversion_url": "https://app.monarchmoney.com/settings/integrations"
+  },
+  "transactions": [
+    {
+      "id": "demo_tx_1",
+      "date": "2026-11-28",
+      "pending": false,
+      "merchant": "Dunkin'",
+      "amount": -7.0,
+      "category": "Coffee Shops",
+      "account": "American Express Gold Card (...1002)",
+      "account_id": "demo_acct_amex_gold"
+    },
+    {
+      "id": "demo_tx_2",
+      "date": "2026-11-26",
+      "pending": false,
+      "merchant": "Shake Shack",
+      "amount": -14.85,
+      "category": "Restaurants",
+      "account": "American Express Gold Card (...1002)",
+      "account_id": "demo_acct_amex_gold"
+    },
+    {
+      "id": "demo_tx_3",
+      "date": "2026-11-24",
+      "pending": false,
+      "merchant": "Trader Joe's",
+      "amount": -68.4,
+      "category": "Groceries",
+      "account": "American Express Gold Card (...1002)",
+      "account_id": "demo_acct_amex_gold"
+    },
+    {
+      "id": "demo_tx_4",
+      "date": "2026-11-20",
+      "pending": false,
+      "merchant": "Capital One Travel",
+      "amount": -312.0,
+      "category": "Travel",
+      "account": "Venture X (...1001)",
+      "account_id": "demo_acct_venture_x"
+    },
+    {
+      "id": "demo_tx_5",
+      "date": "2026-11-18",
+      "pending": false,
+      "merchant": "Uber Eats",
+      "amount": -22.5,
+      "category": "Restaurants",
+      "account": "American Express Gold Card (...1002)",
+      "account_id": "demo_acct_amex_gold"
+    },
+    {
+      "id": "demo_tx_6",
+      "date": "2026-11-15",
+      "pending": false,
+      "merchant": "NYC MTA Subway",
+      "amount": -2.9,
+      "category": "Public Transit",
+      "account": "Sapphire Preferred (...1003)",
+      "account_id": "demo_acct_sapphire"
+    }
+  ]
+}

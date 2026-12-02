@@ -1,0 +1,613 @@
+{
+  "version": "2026.12.2",
+  "updated_at": "2026-12-01",
+  "source": "PerkPilot Verified Ratio Feed",
+  "partners": [
+    {
+      "id": "american_airlines",
+      "name": "American Airlines AAdvantage",
+      "code": "AA",
+      "category": "airline",
+      "alliance": "Oneworld",
+      "transfer_time": "Instant",
+      "ratios": [
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "Direct 1:1 from Citi Strata Premier. Book JAL First/Business US \u2194 Tokyo (60k\u201380k), Qatar Qsuites (70k), or domestic AA web specials.",
+      "point_value_usd": 0.016
+    },
+    {
+      "id": "hyatt",
+      "name": "World of Hyatt",
+      "code": "HYATT",
+      "category": "hotel",
+      "alliance": "Hotels",
+      "transfer_time": "Instant",
+      "ratios": [
+        {
+          "program": "chase_ur",
+          "label": "Chase",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "Highest-value hotel transfer (2.0\u00a2\u20133.5\u00a2/pt): Category 1\u20134 hotels from 3.5k\u201315k/nt, Park Hyatt Tokyo/Kyoto/NYC 35k\u201345k/nt.",
+      "point_value_usd": 0.021
+    },
+    {
+      "id": "flying_blue",
+      "name": "Air France / KLM Flying Blue",
+      "code": "AF/KL",
+      "category": "airline",
+      "alliance": "SkyTeam",
+      "transfer_time": "Instant",
+      "ratios": [
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "chase_ur",
+          "label": "Chase",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "wf_rewards",
+          "label": "WF",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "20k\u201325k Economy / 50k\u201360k Business US \u2194 Europe, plus monthly 25% off Promo Rewards.",
+      "point_value_usd": 0.014
+    },
+    {
+      "id": "virgin_atlantic",
+      "name": "Virgin Atlantic Flying Club",
+      "code": "VS",
+      "category": "airline",
+      "alliance": "SkyTeam + ANA",
+      "transfer_time": "Instant",
+      "ratios": [
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "chase_ur",
+          "label": "Chase",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "wf_rewards",
+          "label": "WF",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "52.5k\u201372.5k ANA Business Class US \u2194 Tokyo, or dynamic saver awards to London from 29k Biz.",
+      "point_value_usd": 0.014
+    },
+    {
+      "id": "british_avios",
+      "name": "British Airways / Qatar / Iberia Avios",
+      "code": "AVIOS",
+      "category": "airline",
+      "alliance": "Oneworld",
+      "transfer_time": "Instant",
+      "ratios": [
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "chase_ur",
+          "label": "Chase",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "wf_rewards",
+          "label": "WF",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "70k Qatar Qsuites US \u2194 Doha, 34k\u201340.5k Iberia Biz East Coast \u2194 Madrid, Avios freely movable 1:1 between BA, Qatar, Iberia, Finnair & Aer Lingus.",
+      "point_value_usd": 0.014
+    },
+    {
+      "id": "cathay_asia_miles",
+      "name": "Cathay Pacific Asia Miles",
+      "code": "CX",
+      "category": "airline",
+      "alliance": "Oneworld",
+      "transfer_time": "Instant\u201324h",
+      "ratios": [
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "5:4",
+          "multiplier": 0.8
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "Use Capital One or Citi (1:1) over Amex (devalued to 5:4)! 84k\u2013115k Cathay Business Class US \u2194 Hong Kong / Asia.",
+      "point_value_usd": 0.015
+    },
+    {
+      "id": "aeroplan",
+      "name": "Air Canada Aeroplan",
+      "code": "AC",
+      "category": "airline",
+      "alliance": "Star Alliance",
+      "transfer_time": "Instant",
+      "ratios": [
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "chase_ur",
+          "label": "Chase",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "60k\u201370k Biz to Europe, 75k\u201387.5k EVA/ANA/Singapore Biz US \u2194 Asia, plus add a stopover for +5,000 pts.",
+      "point_value_usd": 0.015
+    },
+    {
+      "id": "jal",
+      "name": "Japan Airlines Mileage Bank",
+      "code": "JL",
+      "category": "airline",
+      "alliance": "Oneworld",
+      "transfer_time": "Instant\u201324h",
+      "ratios": [
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "2:1.5",
+          "multiplier": 0.75
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "55k JAL A350-1000 Business Class one-way US \u2194 Tokyo (transfer Citi 1:1 over CapOne 2:1.5).",
+      "point_value_usd": 0.016
+    },
+    {
+      "id": "ana",
+      "name": "ANA Mileage Club",
+      "code": "NH",
+      "category": "airline",
+      "alliance": "Star Alliance",
+      "transfer_time": "2\u20133 days",
+      "ratios": [
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "100k\u2013110k round-trip (or 50k\u201355k one-way) ANA 'The Room' Business Class US \u2194 Japan.",
+      "point_value_usd": 0.016
+    },
+    {
+      "id": "avianca_lifemiles",
+      "name": "Avianca LifeMiles",
+      "code": "AV",
+      "category": "airline",
+      "alliance": "Star Alliance",
+      "transfer_time": "Instant",
+      "ratios": [
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "wf_rewards",
+          "label": "WF",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "63k\u201380k Lufthansa / SWISS / ANA / United Business Class with $0 carrier surcharges.",
+      "point_value_usd": 0.014
+    },
+    {
+      "id": "singapore_krisflyer",
+      "name": "Singapore Airlines KrisFlyer",
+      "code": "SQ",
+      "category": "airline",
+      "alliance": "Star Alliance",
+      "transfer_time": "Instant\u201324h",
+      "ratios": [
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "chase_ur",
+          "label": "Chase",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "81k Biz JFK \u2194 Frankfurt fifth-freedom or 107k\u2013111.5k nonstop US \u2194 Singapore.",
+      "point_value_usd": 0.014
+    },
+    {
+      "id": "united",
+      "name": "United MileagePlus",
+      "code": "UA",
+      "category": "airline",
+      "alliance": "Star Alliance",
+      "transfer_time": "Instant",
+      "ratios": [
+        {
+          "program": "chase_ur",
+          "label": "Chase",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "Free award changes/cancellations, Excursionist Perk, 80k\u2013100k Polaris saver awards.",
+      "point_value_usd": 0.013
+    },
+    {
+      "id": "jetblue",
+      "name": "JetBlue TrueBlue",
+      "code": "B6",
+      "category": "airline",
+      "alliance": "Non-Alliance",
+      "transfer_time": "Instant",
+      "ratios": [
+        {
+          "program": "chase_ur",
+          "label": "Chase",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "5:4",
+          "multiplier": 0.8
+        },
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "5:3",
+          "multiplier": 0.6
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "Transfer Chase or Citi (1:1) rather than Amex (5:4) or CapOne (5:3); Mint Business to Europe/transcon + Qatar partner awards.",
+      "point_value_usd": 0.0135
+    },
+    {
+      "id": "turkish",
+      "name": "Turkish Airlines Miles&Smiles",
+      "code": "TK",
+      "category": "airline",
+      "alliance": "Star Alliance",
+      "transfer_time": "Instant\u201324h",
+      "ratios": [
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "10k United domestic Economy (including Hawaii) or 65k Business Class US \u2194 Istanbul.",
+      "point_value_usd": 0.014
+    },
+    {
+      "id": "choice_privileges",
+      "name": "Choice Privileges",
+      "code": "CHOICE",
+      "category": "hotel",
+      "alliance": "Hotels",
+      "transfer_time": "Instant",
+      "ratios": [
+        {
+          "program": "wf_rewards",
+          "label": "WF",
+          "ratio_text": "1:2",
+          "multiplier": 2.0
+        },
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1.5",
+          "multiplier": 1.5
+        },
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "8k Choice pts/nt for Comfort Hotels in Tokyo/Osaka (~5.4k Citi pts at 1:1.5 or 4k WF pts at 1:2) & Nordic Strawberry luxury properties.",
+      "point_value_usd": 0.0065
+    },
+    {
+      "id": "hilton",
+      "name": "Hilton Honors",
+      "code": "HILTON",
+      "category": "hotel",
+      "alliance": "Hotels",
+      "transfer_time": "Instant",
+      "ratios": [
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "1:2",
+          "multiplier": 2.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "Amex transfers 1:2 (often 1:2.6 during 30% promos)\u2014useful for topping off standard room awards at Waldorf Astoria / Conrad.",
+      "point_value_usd": 0.005
+    },
+    {
+      "id": "marriott",
+      "name": "Marriott Bonvoy",
+      "code": "BONVOY",
+      "category": "hotel",
+      "alliance": "Hotels",
+      "transfer_time": "Instant\u201324h",
+      "ratios": [
+        {
+          "program": "amex_mr",
+          "label": "Amex",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "chase_ur",
+          "label": "Chase",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "bilt_pts",
+          "label": "Bilt",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "5th Night Free on award stays; wait for 35%\u201350% Chase/Amex transfer bonuses before topping off.",
+      "point_value_usd": 0.008
+    },
+    {
+      "id": "wyndham",
+      "name": "Wyndham Rewards",
+      "code": "WYND",
+      "category": "hotel",
+      "alliance": "Hotels",
+      "transfer_time": "Instant\u201324h",
+      "ratios": [
+        {
+          "program": "cap1_miles",
+          "label": "CapOne",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        },
+        {
+          "program": "citi_typ",
+          "label": "Citi",
+          "ratio_text": "1:1",
+          "multiplier": 1.0
+        }
+      ],
+      "active_bonus": null,
+      "sweet_spot": "15k\u201330k/nt Vacasa vacation rentals & all-inclusive resorts.",
+      "point_value_usd": 0.009
+    }
+  ]
+}
